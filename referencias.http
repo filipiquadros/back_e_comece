@@ -1,0 +1,45 @@
+###
+
+GET http://localhost:3000/produtos
+
+###
+
+GET http://localhost:3000/usuarios
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "marcos",
+    "email": "marquinhoLindo@gmail.com",
+    "senha": "1234",
+    "tipo": "adm"
+}
+
+###
+
+PUT http://localhost:3000/usuarios/3
+Content-Type: application/json
+
+{
+    "nome": "kayson",
+    "email": "kaysoncaetanogelsleichter@gmail.com",
+    "senha": "23",
+    "tipo": "cliente"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/3
+
+###
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "marquinhoLindo@gmail.com",
+    "senha": "1234"
+}
